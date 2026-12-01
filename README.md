@@ -1,37 +1,46 @@
-# 👩🏻‍💻 Sofhia Neres
+<img src="assets/banner.svg" width="100%" alt="Sofhia Neres — Eu crio apps que cuidam de quem importa." />
 
-<p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=FF00CC&size=26&width=700&lines=FullStack+em+formação;HTML+CSS+Python+Git" />
+## Oi, eu sou a Sofhia 👋
+
+Estudante de **Desenvolvimento de Sistemas**. Hoje meu foco é o **LumiKids**, um app de controle parental para Android com **inteligência artificial rodando no próprio celular**, servidor em Python e banco no Supabase.
+
+<p>
+  <a href="https://github.com/SofhiaNeres/lumikids-downloads"><img src="https://img.shields.io/badge/BAIXAR%20O%20LUMIKIDS-E8338C?style=for-the-badge&logo=android&logoColor=white" alt="Baixar o LumiKids" /></a>
+  <img src="https://img.shields.io/github/followers/SofhiaNeres?label=SEGUIDORES&style=for-the-badge&color=2F5DD8&labelColor=1B1B2F" alt="Seguidores" />
 </p>
+
+## O que estou construindo
 
 <table>
   <tr>
-    <td>
-      💻 Estudante de Desenvolvimento de Sistemas <br>
-      🚀 Evoluindo todos os dias na programação
+    <td width="50%" valign="top">
+      <a href="https://github.com/SofhiaNeres/lumikids-downloads"><img src="assets/card-responsavel.svg" width="100%" alt="LumiKids · app do responsável" /></a>
     </td>
-    <td>
-        <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" width="220px" />
+    <td width="50%" valign="top">
+      <a href="https://github.com/SofhiaNeres/lumikids-downloads"><img src="assets/card-crianca.svg" width="100%" alt="LumiKids · app da criança" /></a>
     </td>
   </tr>
 </table>
+
+### Como o LumiKids funciona
+
+```
+ App do responsável (Flutter)            App da criança (Flutter + Kotlin)
+ tempo de tela · bloqueios · relatórios  VPN local · IA NudeNet no aparelho
+              \                                   /
+               \──────►  API em Python (FastAPI)  ◄──/
+                               │
+                           Supabase
+```
+
+- **IA no próprio celular:** o modelo NudeNet roda com ONNX Runtime no Android. A tela é analisada cerca de uma vez por segundo e as imagens **nunca saem do aparelho**; o servidor recebe só o aviso do bloqueio.
+- **Funciona sem internet:** depois que o celular da criança é vinculado, a análise e o bloqueio continuam offline. Os eventos ficam numa fila criptografada e são enviados quando a conexão volta.
+- **Dois apps separados:** o app do responsável não tem VPN nem IA; o da criança traz a proteção nativa em Kotlin.
+
+> O código do LumiKids é privado. Se quiser ver mais detalhes ou conversar sobre o projeto, me chama!
+
+## Ferramentas
+
 <p>
-  <img src="https://img.shields.io/github/followers/SofhiaNeres?label=Seguidores&style=for-the-badge&color=FF69B4" />
-  <img src="https://img.shields.io/github/stars/SofhiaNeres?label=Estrelas&style=for-the-badge&color=FFB6C1" />
+  <img height="44" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,python,fastapi,supabase,postgres,git,html,css" alt="Flutter, Dart, Kotlin, Android Studio, Python, FastAPI, Supabase, Postgres, Git, HTML, CSS" />
 </p>
-
----
-
-<p>
-  <img height="35" src="https://skillicons.dev/icons?i=html,css,python,git" />
-</p>
-
-<p>
-  <p>
-  <img height="150" src="https://github-readme-stats-sigma-five.vercel.app/api?username=SofhiaNeres&show_icons=true&theme=radical&hide_border=true" />
-  <img height="150" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=SofhiaNeres&layout=compact&theme=radical&hide_border=true" />
-</p>
-
-
-
-

@@ -5,6 +5,7 @@
 Estudante de **Desenvolvimento de Sistemas**. Hoje meu foco é o **LumiKids**, um app de controle parental para Android com **inteligência artificial rodando no próprio celular**, servidor em Python e banco no Supabase.
 
 <p>
+  <a href="https://sofhianeres.github.io"><img src="https://img.shields.io/badge/VER%20MEU%20PORTF%C3%93LIO-0E1116?style=for-the-badge&logo=githubpages&logoColor=white" alt="Ver meu portfólio" /></a>
   <a href="https://github.com/SofhiaNeres/lumikids-downloads"><img src="https://img.shields.io/badge/BAIXAR%20O%20LUMIKIDS-E8338C?style=for-the-badge&logo=android&logoColor=white" alt="Baixar o LumiKids" /></a>
   <img src="https://img.shields.io/github/followers/SofhiaNeres?label=SEGUIDORES&style=for-the-badge&color=2F5DD8&labelColor=1B1B2F" alt="Seguidores" />
 </p>

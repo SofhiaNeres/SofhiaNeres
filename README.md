@@ -35,3 +35,7 @@ Estudante de **Desenvolvimento de Sistemas**. Hoje meu foco é o **LumiKids**, u
 <p>
   <img height="44" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,python,fastapi,supabase,postgres,git,html,css" alt="Flutter, Dart, Kotlin, Android Studio, Python, FastAPI, Supabase, Postgres, Git, HTML, CSS" />
 </p>
+
+<br />
+
+<img src="assets/footer.svg" width="100%" alt="Obrigada por rolar até aqui! Quer conversar sobre o LumiKids? Me chama aqui no GitHub." />

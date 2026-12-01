@@ -24,15 +24,6 @@ Estudante de **Desenvolvimento de Sistemas**. Hoje meu foco é o **LumiKids**, u
 
 ### Como o LumiKids funciona
 
-```
- App do responsável (Flutter)            App da criança (Flutter + Kotlin)
- tempo de tela · bloqueios · relatórios  VPN local · IA NudeNet no aparelho
-              \                                   /
-               \──────►  API em Python (FastAPI)  ◄──/
-                               │
-                           Supabase
-```
-
 - **IA no próprio celular:** o modelo NudeNet roda com ONNX Runtime no Android. A tela é analisada cerca de uma vez por segundo e as imagens **nunca saem do aparelho**; o servidor recebe só o aviso do bloqueio.
 - **Funciona sem internet:** depois que o celular da criança é vinculado, a análise e o bloqueio continuam offline. Os eventos ficam numa fila criptografada e são enviados quando a conexão volta.
 - **Dois apps separados:** o app do responsável não tem VPN nem IA; o da criança traz a proteção nativa em Kotlin.

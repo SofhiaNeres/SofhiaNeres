@@ -32,7 +32,7 @@
       <path class="tw" d="M770 140 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z"/>
       <path class="tw" style="animation-delay:.8s" d="M720 168 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z"/>
       <path class="tw" style="animation-delay:1.5s" d="M560 186 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z"/>
-      <path class="tw" style="animation-delay:.4s" d="M790 52 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z"/>
+      <path class="tw" style="animation-delay:.4s" d="M760 40 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z"/>
     </g>
 
     <!-- boneca espiando -->
@@ -47,8 +47,15 @@
 
   <!-- balão "tchau" -->
   <g>
-    <rect x="806" y="54" width="104" height="44" rx="16" fill="#FFFFFF" filter="url(#hard)"/>
+    <rect x="790" y="50" width="136" height="48" rx="16" fill="#FFFFFF" filter="url(#hard)"/>
     <path d="M884 96 L906 116 L898 96 Z" fill="#FFFFFF"/>
-    <text x="858" y="83" text-anchor="middle" font-size="18" font-weight="700" fill="#0E1116">tchau!</text>
+    <text x="838" y="83" text-anchor="middle" font-size="18" font-weight="700" fill="#0E1116">tchau!</text>
+    <g class="wave">
+      <ellipse cx="896" cy="80" rx="9" ry="7.5" fill="#F2449B"/>
+      <ellipse cx="884" cy="69" rx="3.6" ry="4.6" fill="#F2449B" transform="rotate(-25 884 69)"/>
+      <ellipse cx="892" cy="64" rx="3.6" ry="4.8" fill="#F2449B" transform="rotate(-8 892 64)"/>
+      <ellipse cx="901" cy="64" rx="3.6" ry="4.8" fill="#F2449B" transform="rotate(8 901 64)"/>
+      <ellipse cx="909" cy="69" rx="3.6" ry="4.6" fill="#F2449B" transform="rotate(25 909 69)"/>
+    </g>
   </g>
 </svg>
